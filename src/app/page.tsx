@@ -4,42 +4,47 @@ import { ClaimSuggestion } from '@/components/claim-suggestion';
 import { DocumentDrafting } from '@/components/document-drafting';
 import { PriorArtSearch } from '@/components/prior-art-search';
 import { Gavel, FileText, FileSearch } from 'lucide-react';
+import { WelcomeHeader } from '@/components/welcome-header';
 
 export default function Home() {
   return (
     <div className="flex min-h-screen w-full flex-col bg-background">
       <Header />
-      <main className="flex flex-1 flex-col items-center gap-4 p-4 md:gap-8 md:p-8">
-        <div className="w-full max-w-4xl">
-          <h1 className="text-3xl font-bold tracking-tight text-center mb-2 font-headline">
-            Your AI-Powered Legal Assistant
-          </h1>
-          <p className="text-muted-foreground text-center mb-8">
-            Leverage generative AI for legal claim suggestions, document drafting, and prior art searches.
-          </p>
+      <main className="flex flex-1 flex-col items-center gap-8 p-4 md:p-8">
+        <div className="w-full max-w-5xl">
+          <WelcomeHeader />
 
           <Tabs defaultValue="claim-suggestion" className="w-full">
-            <TabsList className="grid w-full grid-cols-3 h-auto">
-              <TabsTrigger value="claim-suggestion" className="py-2">
+            <TabsList className="grid w-full grid-cols-3 h-auto rounded-lg bg-card border p-2">
+              <TabsTrigger
+                value="claim-suggestion"
+                className="py-2 data-[state=active]:bg-primary data-[state=active]:text-primary-foreground rounded-md"
+              >
                 <Gavel className="mr-2 h-4 w-4" />
                 Claim Suggestion
               </TabsTrigger>
-              <TabsTrigger value="document-drafting" className="py-2">
+              <TabsTrigger
+                value="document-drafting"
+                className="py-2 data-[state=active]:bg-primary data-[state=active]:text-primary-foreground rounded-md"
+              >
                 <FileText className="mr-2 h-4 w-4" />
                 Document Drafting
               </TabsTrigger>
-              <TabsTrigger value="prior-art-search" className="py-2">
+              <TabsTrigger
+                value="prior-art-search"
+                className="py-2 data-[state=active]:bg-primary data-[state=active]:text-primary-foreground rounded-md"
+              >
                 <FileSearch className="mr-2 h-4 w-4" />
                 Prior Art Search
               </TabsTrigger>
             </TabsList>
-            <TabsContent value="claim-suggestion">
+            <TabsContent value="claim-suggestion" className="mt-6">
               <ClaimSuggestion />
             </TabsContent>
-            <TabsContent value="document-drafting">
+            <TabsContent value="document-drafting" className="mt-6">
               <DocumentDrafting />
             </TabsContent>
-            <TabsContent value="prior-art-search">
+            <TabsContent value="prior-art-search" className="mt-6">
               <PriorArtSearch />
             </TabsContent>
           </Tabs>
