@@ -77,7 +77,7 @@ export function ClaimSuggestion() {
                     <FormControl>
                       <Textarea
                         placeholder="Describe the situation in detail..."
-                        className="min-h-[150px] resize-y"
+                        className="min-h-[120px] md:min-h-[150px] resize-y"
                         {...field}
                       />
                     </FormControl>

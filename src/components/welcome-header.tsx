@@ -18,7 +18,7 @@ export function WelcomeHeader() {
 
   return (
     <div className="mb-8">
-      <h1 className="text-3xl font-bold tracking-tight text-center font-headline">
+      <h1 className="text-2xl md:text-3xl font-bold tracking-tight text-center font-headline">
         {greeting ? `${greeting}, ready to dive in?` : 'Welcome to LegiAI'}
       </h1>
       <p className="text-muted-foreground text-center mt-2">

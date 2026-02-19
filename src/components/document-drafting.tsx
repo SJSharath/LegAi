@@ -77,7 +77,7 @@ export function DocumentDrafting() {
                     <FormControl>
                       <Textarea
                         placeholder="e.g., A demand letter for unpaid rent of $1,200 for the property at 123 Main St..."
-                        className="min-h-[150px] resize-y"
+                        className="min-h-[120px] md:min-h-[150px] resize-y"
                         {...field}
                       />
                     </FormControl>

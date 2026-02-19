@@ -72,7 +72,7 @@ export function PriorArtSearch() {
                     <FormControl>
                       <Textarea
                         placeholder="e.g., A method for a decentralized social media platform using blockchain technology..."
-                        className="min-h-[150px] resize-y"
+                        className="min-h-[120px] md:min-h-[150px] resize-y"
                         {...field}
                       />
                     </FormControl>

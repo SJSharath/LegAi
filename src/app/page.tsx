@@ -15,7 +15,7 @@ export default function Home() {
           <WelcomeHeader />
 
           <Tabs defaultValue="claim-suggestion" className="w-full">
-            <TabsList className="grid w-full grid-cols-3 h-auto rounded-lg bg-card border p-2">
+            <TabsList className="grid h-auto w-full grid-cols-1 gap-2 rounded-lg border bg-card p-2 md:grid-cols-3">
               <TabsTrigger
                 value="claim-suggestion"
                 className="py-2 data-[state=active]:bg-primary data-[state=active]:text-primary-foreground rounded-md"
